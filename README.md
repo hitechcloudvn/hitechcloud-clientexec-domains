@@ -1,8 +1,18 @@
-# HiTechCloud domain registrar for ClientExec
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud Domain Registrar for ClientExec: ClientExec registrar plugin that sells .vn and international domains"></p>
 
-[Tiếng Việt](README.vi.md) · [hitechcloud-clientexec-core](https://github.com/hitechcloudvn/hitechcloud-clientexec-core)
+# HiTechCloud Domain Registrar for ClientExec
 
-ClientExec registrar plugin **HiTechCloud**: register, transfer and renew .vn and international domains on your my.hitechcloud.vn reseller account through the public User API.
+**English** · [Tiếng Việt](README.vi.md)
+
+ClientExec registrar plugin **HiTechCloud**. It checks, registers, transfers and renews domains on your [my.hitechcloud.vn](https://my.hitechcloud.vn) reseller account through the public User API, and can import the domains you already hold there. The logic is in [hitechcloud-clientexec-core](https://github.com/hitechcloudvn/hitechcloud-clientexec-core), bundled in the release zip.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-clientexec-domains-en.pptx), [PDF](docs/presentation/hitechcloud-clientexec-domains-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the registrar plugin does: Domain check; Register and transfer; Renewal; Nameservers and lock; Contacts and EPP code; Domain import"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Register → Contact and lookup → Order → Payment"></p>
 
 ## Requirements
 
@@ -10,7 +20,7 @@ ClientExec 6.x, PHP 8.1+, a my.hitechcloud.vn account with a personal access tok
 
 ## Install
 
-1. Download `hitechcloud-clientexec-domains-vX.Y.Z.zip` from [Releases](../../releases) and extract it into `plugins/registrars/` (you get `plugins/registrars/hitechcloud/` with dependencies in `vendor/`).
+1. Download `hitechcloud-clientexec-domains-vX.Y.Z.zip` from [Releases](https://github.com/hitechcloudvn/hitechcloud-clientexec-domains/releases) and extract it into `plugins/registrars/` (you get `plugins/registrars/hitechcloud/` with dependencies in `vendor/`).
 2. Settings → Plugins → Registrars → **HiTechCloud**: token, OTE sandbox first, pay with credit. Assign it to your TLDs.
 
 ## Function mapping
@@ -28,7 +38,7 @@ ClientExec 6.x, PHP 8.1+, a my.hitechcloud.vn account with a personal access tok
 | Cancel | Turns auto-renew off |
 | Delete, getTLDsAndPrices, DNS | Not offered → clear error |
 
-## Limitations (honest)
+## Limitations
 
 Operations the User API does not offer **fail with a clear error** instead of pretending to succeed. The upstream service is billed to your HiTechCloud account when it is created.
 
@@ -39,3 +49,7 @@ This plugin was **not** run inside a real ClientExec installation: ClientExec is
 ## License
 
 MIT
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
